@@ -217,8 +217,8 @@
 {
     #if {${fishingWin}}
     {
-        autobrag I won a fishing durby! $fishingXp xp and %1 gold!;
-        post $name won a fishing durby! $fishingXp xp and %1 gold!;
+        autobrag I won a fishing derby! $fishingXp xp and %1 gold!;
+        post $name won a fishing derby! $fishingXp xp and %1 gold!;
         #variable {fishingWin} {0}
     };
     #elseif {${archeryWin}}
@@ -293,7 +293,7 @@
 }
 {9}
 
-#ACTION {^[event] announcement: THE FISHING DERBY HAS ENDED, PLAYER '%w' IS THE WINNER!$}
+#ACTION {^[event] announcement: THE FISHING DERBY HAS ENDED, PLAYER '%w' IS THE WINNER WITH %* weigh{t?}ing %d pounds!$}
 {
     #local {tmp} {};
     #format {tmp} {%l} {%1};
